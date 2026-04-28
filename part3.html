@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Part 3 · Risks &amp; Misconceptions | LLM vs Chatbot</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-curtain"></div>
+  <div class="scroll-progress"></div>
+
+  <nav class="chapter-rail" aria-label="Chapter navigation">
+    <a href="index.html" data-label="Introduction"></a>
+    <a href="part1.html" data-label="Part 1 · What are LLMs"></a>
+    <a href="part2.html" data-label="Part 2 · LLMs vs Chatbots"></a>
+    <a href="part3.html" data-label="Part 3 · Risks"></a>
+    <a href="references.html" data-label="References"></a>
+  </nav>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html">LLM <em>vs</em> Chatbot</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Introduction</a>
+        <a href="part1.html">Part 1</a>
+        <a href="part2.html">Part 2</a>
+        <a href="part3.html">Part 3</a>
+        <a href="references.html">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="chapter-hero">
+      <div class="hero-body">
+        <p class="eyebrow reveal">Part 03</p>
+        <h1>
+          <span class="mask-reveal" style="--reveal-delay: 80ms">Risks,</span>
+          <span class="mask-reveal" style="--reveal-delay: 260ms">misconceptions,</span>
+          <span class="mask-reveal" style="--reveal-delay: 440ms">&amp; <em>critical</em> reflection.</span>
+        </h1>
+        <p class="lede reveal" style="--reveal-delay: 720ms">As LLMs and chatbots become embedded in communication and content production, a range of risks has emerged. This section names six of them — and dismantles five of the most stubborn misconceptions.</p>
+        <p class="reveal" style="--reveal-delay: 900ms">On the right: a small demonstration. Watch a <span class="token warn">fake citation</span> get generated, then exposed. This is what <span class="token warn">hallucination</span> looks like.</p>
+      </div>
+
+      <aside class="hero-hook" aria-label="Hallucination demo">
+        <div class="hook-halluc">
+          <span class="halluc-hint">Hallucination · Demo</span>
+          <div class="halluc-output" aria-live="polite"></div>
+          <div class="halluc-reveal">
+            <strong>This citation does not exist.</strong> Neither does the paper. Neither does the statistic. Fluent ≠ factual.
+          </div>
+          <button type="button" class="halluc-action" disabled>Generating…</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section-band" aria-labelledby="risks-heading">
+      <div class="section-head reveal">
+        <p class="eyebrow">3.1 Risks &amp; controversies</p>
+        <h2 id="risks-heading">Six places the wheels come off.</h2>
+        <p>Each concern below has significant implications for AI and digital media. Hover any card.</p>
+      </div>
+
+      <div class="risk-header reveal" aria-hidden="true"></div>
+
+      <div class="risk-deck">
+        <article class="risk-card reveal" data-num="01">
+          <h3>Hallucination</h3>
+          <p>The generation of text that appears fluent and confident but is factually incorrect. Because the output is linguistically coherent, users may accept fabricated claims, citations, or statistics without verification. Dangerous in <span class="token warn">healthcare</span>, <span class="token warn">legal advice</span>, and academic research. Not a bug that can be fully patched — it's an inherent consequence of probabilistic generation (Ji et al., 2023).</p>
+        </article>
+
+        <article class="risk-card reveal" data-num="02">
+          <h3>Bias &amp; Fairness</h3>
+          <p>LLMs are trained on vast corpora that inevitably encode the biases of the societies that produced them. Models may reproduce or amplify stereotypes across <span class="token warn">gender</span>, <span class="token warn">race</span>, ethnicity, religion, and socioeconomic status. When deployed at scale, even subtle biases can have outsized effects (Bender et al., 2021). <span class="token">RLHF</span> reduces but does not eliminate these.</p>
+        </article>
+
+        <article class="risk-card reveal" data-num="03">
+          <h3>Misinformation &amp; Synthetic Media</h3>
+          <p>Generative AI has dramatically lowered the cost and skill threshold for producing convincing fake content — fabricated news articles, synthetic images, <span class="token warn">deepfakes</span>. It is becoming harder for audiences and automated detection systems to distinguish reliable information from AI-generated narratives, with direct implications for journalism, elections, and public trust.</p>
+        </article>
+
+        <article class="risk-card reveal" data-num="04">
+          <h3>Copyright &amp; IP</h3>
+          <p>LLMs are trained on datasets that often include copyrighted material — books, news articles, source code. Content creators and publishers have raised legitimate concerns about their work being used for commercial models without <span class="token warn">consent</span>, <span class="token warn">attribution</span>, or compensation. The <span class="token">NYT v. OpenAI</span> lawsuit exemplifies the intensity of this dispute.</p>
+        </article>
+
+        <article class="risk-card reveal" data-num="05">
+          <h3>Privacy &amp; Data Governance</h3>
+          <p>Users frequently share personal, sensitive, or proprietary information during chatbot interactions. Key concerns: how conversation data is stored, whether it is used for further <span class="token warn">model training</span>, and whether it could be inadvertently surfaced in responses to other users. Transparency remains inconsistent across AI platforms.</p>
+        </article>
+
+        <article class="risk-card reveal" data-num="06">
+          <h3>Over-reliance &amp; Anthropomorphism</h3>
+          <p>As AI tools become more capable, users may delegate <span class="token warn">critical thinking</span>, writing, and decision-making to the system. Exacerbated by anthropomorphic design: conversational UI mimics human chat, so users develop false trust and drop their critical guard. Over time, this may erode analytical skills — particularly in education.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="misc-heading">
+      <div class="section-head reveal">
+        <p class="eyebrow">3.2 Common misconceptions</p>
+        <h2 id="misc-heading">Flip a card. See what's really true.</h2>
+        <p>Public understanding of LLMs is often shaped by media hype, marketing language, and surface experience. Click or tap each myth to see the correction.</p>
+      </div>
+
+      <div class="flip-grid">
+        <div class="flip-card reveal" style="--reveal-delay: 0ms">
+          <div class="flip-face front">
+            <span class="flip-tag">Misconception</span>
+            <p class="flip-text">"The more fluent the answer, the more accurate it is."</p>
+            <span class="flip-hint">Tap to see correction</span>
+          </div>
+          <div class="flip-face back">
+            <span class="flip-tag">Evidence-based correction</span>
+            <p class="flip-text">Fluency and factual accuracy are independent properties. LLMs are optimised to produce coherent, natural-sounding text — not to verify truth. Smooth prose can still contain fabricated citations. Treat fluency as a feature of language ability, not reliability.</p>
+          </div>
+        </div>
+
+        <div class="flip-card reveal" style="--reveal-delay: 80ms">
+          <div class="flip-face front">
+            <span class="flip-tag">Misconception</span>
+            <p class="flip-text">"Chatbots truly understand what users say."</p>
+            <span class="flip-hint">Tap to see correction</span>
+          </div>
+          <div class="flip-face back">
+            <span class="flip-tag">Evidence-based correction</span>
+            <p class="flip-text">Current LLMs process language by identifying statistical patterns and predicting probable next tokens. This simulates understanding but is fundamentally different from human comprehension, which involves experience and intention. The "empathy" is a tuned reflection of training data.</p>
+          </div>
+        </div>
+
+        <div class="flip-card reveal" style="--reveal-delay: 160ms">
+          <div class="flip-face front">
+            <span class="flip-tag">Misconception</span>
+            <p class="flip-text">"All AI chatbots work the same way."</p>
+            <span class="flip-hint">Tap to see correction</span>
+          </div>
+          <div class="flip-face back">
+            <span class="flip-tag">Evidence-based correction</span>
+            <p class="flip-text">Different chatbot products are built on different underlying models, employ different prompting strategies, apply different safety filters, and integrate different retrieval mechanisms like RAG. This is why the same question can produce significantly different responses across platforms.</p>
+          </div>
+        </div>
+
+        <div class="flip-card reveal" style="--reveal-delay: 240ms">
+          <div class="flip-face front">
+            <span class="flip-tag">Misconception</span>
+            <p class="flip-text">"AI will fully replace human creators."</p>
+            <span class="flip-hint">Tap to see correction</span>
+          </div>
+          <div class="flip-face back">
+            <span class="flip-tag">Evidence-based correction</span>
+            <p class="flip-text">LLMs are powerful generative tools, but they lack intentionality, lived experience, and ethical judgment. They cannot set creative direction or take moral responsibility. The realistic trajectory is augmented collaboration — AI handles scalable tasks while humans retain authorial control and accountability.</p>
+          </div>
+        </div>
+
+        <div class="flip-card reveal" style="--reveal-delay: 320ms">
+          <div class="flip-face front">
+            <span class="flip-tag">Misconception</span>
+            <p class="flip-text">"If content is AI-generated, using it is not plagiarism."</p>
+            <span class="flip-hint">Tap to see correction</span>
+          </div>
+          <div class="flip-face back">
+            <span class="flip-tag">Evidence-based correction</span>
+            <p class="flip-text">Most academic institutions and professional organisations now classify uncredited use of AI-generated content as academic or professional dishonesty. The core principle — that submitted work should reflect the author's own understanding and effort — applies regardless of whether the source is human or machine.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card accent reveal">
+      <h2>Where to go next</h2>
+      <p>This page has made the case for critical reflection. If you want to dig in further — academic papers, news coverage, videos, tools, and official documentation — head to the References page. Everything cited across this site, plus additional recommended reading, is organised there by type.</p>
+    </section>
+
+    <div class="button-row">
+      <a class="button-link secondary" href="part2.html">← Previous: Part 2</a>
+      <a class="button-link" href="references.html">Next: References →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <span>LLM vs Chatbot · Educational Report</span>
+      <span>Part 03 of 03</span>
+    </div>
+  </footer>
+</body>
+</html>

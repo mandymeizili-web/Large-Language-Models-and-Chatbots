@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>References | LLM vs Chatbot</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-curtain"></div>
+  <div class="scroll-progress"></div>
+
+  <nav class="chapter-rail" aria-label="Chapter navigation">
+    <a href="index.html" data-label="Introduction"></a>
+    <a href="part1.html" data-label="Part 1 · What are LLMs"></a>
+    <a href="part2.html" data-label="Part 2 · LLMs vs Chatbots"></a>
+    <a href="part3.html" data-label="Part 3 · Risks"></a>
+    <a href="references.html" data-label="References"></a>
+  </nav>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html">LLM <em>vs</em> Chatbot</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Introduction</a>
+        <a href="part1.html">Part 1</a>
+        <a href="part2.html">Part 2</a>
+        <a href="part3.html">Part 3</a>
+        <a href="references.html">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="chapter-hero">
+      <div class="hero-body">
+        <p class="eyebrow reveal">References</p>
+        <h1>
+          <span class="mask-reveal" style="--reveal-delay: 80ms">Everything</span>
+          <span class="mask-reveal" style="--reveal-delay: 260ms">worth a <em>second</em> tab.</span>
+        </h1>
+        <p class="lede reveal" style="--reveal-delay: 540ms">A curated list of papers, news coverage, videos, tools, and official documentation cited across this site — and a handful of additional recommended readings.</p>
+        <p class="reveal" style="--reveal-delay: 720ms">Use the chips on the right (or below) to filter by source type. The full list filters in place.</p>
+      </div>
+
+      <aside class="hero-hook" aria-label="References filter">
+        <div class="hook-refs">
+          <div class="hook-refs-hint">Filter · Click to browse</div>
+          <div class="hook-refs-chips">
+            <button type="button" class="hook-refs-chip active" data-filter="all">All <span class="chip-count">28</span></button>
+            <button type="button" class="hook-refs-chip" data-filter="academic">Academic <span class="chip-count">9</span></button>
+            <button type="button" class="hook-refs-chip" data-filter="news">News &amp; Media <span class="chip-count">4</span></button>
+            <button type="button" class="hook-refs-chip" data-filter="video">Videos &amp; Talks <span class="chip-count">2</span></button>
+            <button type="button" class="hook-refs-chip" data-filter="tools">Tools &amp; Docs <span class="chip-count">13</span></button>
+          </div>
+
+          <div class="hook-refs-preview">
+            <div class="ref-preview-item" data-type="academic">
+              <span class="ref-type-mini">Academic</span>
+              <span class="ref-title-mini">Attention Is All You Need (Vaswani et al., 2017)</span>
+            </div>
+            <div class="ref-preview-item" data-type="news">
+              <span class="ref-type-mini">News</span>
+              <span class="ref-title-mini">NYT v. OpenAI copyright case (NPR, 2025)</span>
+            </div>
+            <div class="ref-preview-item" data-type="video">
+              <span class="ref-type-mini">Video</span>
+              <span class="ref-title-mini">3Blue1Brown Neural Networks series</span>
+            </div>
+            <div class="ref-preview-item" data-type="tools">
+              <span class="ref-type-mini">Tool</span>
+              <span class="ref-title-mini">Anthropic Claude Documentation</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section-band">
+      <div class="section-head reveal">
+        <p class="eyebrow">Full list · Filtered in place</p>
+        <h2>28 items, by source type.</h2>
+        <p>Videos play inline — click the cover to embed. Academic and news cards expand in place. Click any chip above to filter.</p>
+      </div>
+
+      <div class="refs-full">
+
+        <!-- ACADEMIC -->
+        <div class="ref-row" data-type="academic">
+          <span class="ref-type">Academic · Foundational</span>
+          <h3 class="ref-title">Attention Is All You Need</h3>
+          <p class="ref-meta">Vaswani, A. et al. (2017). NeurIPS. The foundational paper introducing the Transformer architecture.</p>
+          <blockquote class="ref-quote">
+            We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.
+            <cite>Abstract</cite>
+          </blockquote>
+          <p class="ref-summary">The Transformer established the "attention is sufficient" design principle. Rather than processing sequences step-by-step, the Transformer lets every token attend to every other token in parallel — enabling both better long-range context and dramatically faster training. This architecture underpins virtually all modern large language models, from BERT and GPT-2 through GPT-4, Claude, and Gemini.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+
+        <div class="ref-row" data-type="academic">
+          <span class="ref-type">Academic · Ethics</span>
+          <h3 class="ref-title">On the Dangers of Stochastic Parrots</h3>
+          <p class="ref-meta">Bender, E. M. et al. (2021). FAccT Proceedings.</p>
+          <blockquote class="ref-quote">
+            Can language models be too big? We argue that the risks associated with this technology outweigh the benefits.
+            <cite>Abstract</cite>
+          </blockquote>
+          <p class="ref-summary">A critical analysis of the environmental costs, data biases, and societal risks associated with the scaling paradigm in NLP. The paper coined the term "stochastic parrot" — the idea that large language models merely stitch together patterns from training data without genuine understanding. Highly cited in both AI ethics and media studies.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://dl.acm.org/doi/10.1145/3442188.3445922" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+
+        <div class="ref-row" data-type="academic">
+          <span class="ref-type">Academic · Risk taxonomy</span>
+          <h3 class="ref-title">Ethical and Social Risks of Harm from Language Models</h3>
+          <p class="ref-meta">Weidinger, L. et al. (2021). DeepMind.</p>
+          <p class="ref-summary">A DeepMind risk taxonomy categorising harms across six dimensions: discrimination and exclusion, information hazards, misinformation, malicious uses, human–computer interaction harms, and environmental and socioeconomic harms. One of the most widely cited structured frameworks for thinking about what can go wrong with LLMs at scale.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://arxiv.org/abs/2112.04359" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+
+        <div class="ref-row" data-type="academic">
+          <span class="ref-type">Academic · Survey</span>
+          <h3 class="ref-title">Survey of Hallucination in Natural Language Generation</h3>
+          <p class="ref-meta">Ji, Z. et al. (2023). ACM Computing Surveys.</p>
+          <blockquote class="ref-quote">
+            Hallucination is not simply a bug that can be fully patched; it is an inherent consequence of the probabilistic nature of language generation.
+            <cite>Paraphrased summary</cite>
+          </blockquote>
+          <p class="ref-summary">A systematic review covering hallucination types (intrinsic vs extrinsic, closed-domain vs open-domain), root causes, evaluation benchmarks, and mitigation strategies across diverse NLG tasks. The canonical starting point for understanding why factual errors are structural rather than accidental in modern LLMs.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://dl.acm.org/doi/10.1145/3571730" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+
+        <div class="ref-row" data-type="academic">
+          <span class="ref-type">Academic · Media</span>
+          <h3 class="ref-title">The impact of digital analysis and LLMs in digital humanity</h3>
+          <p class="ref-meta">Cigliano, A., Fallucchi, F., &amp; Gerardi, M. (2024). CEUR Workshop Proceedings.</p>
+          <p class="ref-summary">Explores how LLM-based tools are reshaping text analysis in the humanities — from digitised archive processing to sentiment-annotated corpora. Argues that the boundary between computational and humanistic work has become newly permeable.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://ceur-ws.org/Vol-3869/p01.pdf" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+
+        <div class="ref-row" data-type="academic">
+          <span class="ref-type">Academic · Media</span>
+          <h3 class="ref-title">Leveraging LLMs for news values analysis</h3>
+          <p class="ref-meta">Cheema, G. S., et al. (2025). CEUR Workshop Proceedings.</p>
+          <p class="ref-summary">Uses large language models to detect and quantify "news values" — timeliness, proximity, controversy — in journalism corpora. Extends classical journalism theory into computational territory, with concrete benchmarks.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://ceur-ws.org/Vol-4070/short3.pdf" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+
+        <div class="ref-row" data-type="academic">
+          <span class="ref-type">Academic · Media</span>
+          <h3 class="ref-title">Empowering media with generative AI and LLMs</h3>
+          <p class="ref-meta">Plaum, A., et al. (2024). AI4Media white paper.</p>
+          <p class="ref-summary">A European-funded white paper surveying innovations, challenges, and future directions at the intersection of generative AI and media production. Particularly strong on newsroom deployment patterns and the regulatory landscape.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://www.ai4media.eu/wp-content/uploads/2024/10/Empowering-Media-with-Generative-AI-and-Large-Language-Models.pdf" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+
+        <div class="ref-row" data-type="academic">
+          <span class="ref-type">Academic · Platforms</span>
+          <h3 class="ref-title">Simulating social media with LLMs</h3>
+          <p class="ref-meta">Törnberg, P., et al. (2023). arXiv.</p>
+          <p class="ref-summary">Uses LLM-driven agents to simulate how alternative news-feed algorithms would shape public discourse. A rare example of using generative AI as a research method — not just an object — for media studies.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://arxiv.org/abs/2310.05984" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+
+        <div class="ref-row" data-type="academic">
+          <span class="ref-type">Academic · Media</span>
+          <h3 class="ref-title">The impact of LLMs on online news consumption and production</h3>
+          <p class="ref-meta">Zhao, H., &amp; Berman, R. (2026). arXiv.</p>
+          <p class="ref-summary">Empirical analysis of how LLM-driven interfaces (e.g. AI-powered search) are reshaping publisher traffic patterns and newsroom product strategy. Essential reading for anyone thinking about the economic future of journalism.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://arxiv.org/abs/2512.24968" target="_blank" rel="noopener">Source ↗</a>
+          </div>
+        </div>
+
+        <!-- NEWS -->
+        <div class="ref-row" data-type="news">
+          <span class="ref-type">News · Copyright lawsuit</span>
+          <h3 class="ref-title">NYT v. OpenAI — case proceeds to trial</h3>
+          <p class="ref-meta">NPR, March 2025.</p>
+          <blockquote class="ref-quote">
+            Widely regarded as the most significant legal test of whether AI training on copyrighted content constitutes fair use.
+            <cite>Article framing</cite>
+          </blockquote>
+          <p class="ref-summary">In December 2023, the New York Times filed a landmark copyright lawsuit against OpenAI and Microsoft, alleging millions of articles were used without permission to train GPT models. In March 2025, a federal judge rejected OpenAI's motion to dismiss and allowed the core copyright infringement claims to proceed. The outcome will have far-reaching implications for the entire generative AI industry.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://www.npr.org/2025/03/26/nx-s1-5288157/new-york-times-openai-copyright-case-goes-forward" target="_blank" rel="noopener">npr.org ↗</a>
+          </div>
+        </div>
+
+        <div class="ref-row" data-type="news">
+          <span class="ref-type">News · Journalism</span>
+          <h3 class="ref-title">CNET's AI Plagiarism Debacle</h3>
+          <p class="ref-meta">Futurism, January 2023.</p>
+          <blockquote class="ref-quote">
+            A widely cited cautionary example of the risks of deploying LLMs in journalism without adequate editorial oversight.
+            <cite>Industry commentary</cite>
+          </blockquote>
+          <p class="ref-summary">Technology news site CNET quietly published approximately 73 AI-generated articles under the byline "CNET Money Staff" without clear disclosure. Investigations by Futurism revealed that the AI-generated content contained both factual errors and extensive plagiarism, with passages closely mirroring text from competing publications.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://futurism.com/cnet-ai-plagiarism" target="_blank" rel="noopener">futurism.com ↗</a>
+          </div>
+        </div>
+
+        <div class="ref-row" data-type="news">
+          <span class="ref-type">News · Marketing</span>
+          <h3 class="ref-title">The growing importance of LLMs in digital marketing</h3>
+          <p class="ref-meta">Cheema, J. (2025, December 19). Zelst.</p>
+          <p class="ref-summary">Industry-facing summary of how LLMs are being positioned in content production and personalisation workflows. A clear primer on the marketing side of the generative AI conversation.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://www.zelst.io/blog/the-growing-importance-of-large-language-models-in-digital-marketing/" target="_blank" rel="noopener">zelst.io ↗</a>
+          </div>
+        </div>
+
+        <div class="ref-row" data-type="news">
+          <span class="ref-type">News · Policy report</span>
+          <h3 class="ref-title">Lost in translation: LLMs in non-English content analysis</h3>
+          <p class="ref-meta">Nicholas, G., &amp; Bhatia, A. (2023). Center for Democracy &amp; Technology.</p>
+          <p class="ref-summary">One of the strongest accessible readings on global language and moderation issues. Documents how LLM-based content moderation disproportionately fails non-English speakers — with serious consequences for platform governance worldwide.</p>
+          <div class="ref-actions">
+            <button class="ref-toggle" type="button"><span class="toggle-label">Read more</span> <span class="toggle-arrow">▾</span></button>
+            <a class="ref-source-link" href="https://cdt.org/insights/lost-in-translation-large-language-models-in-non-english-content-analysis/" target="_blank" rel="noopener">cdt.org ↗</a>
+          </div>
+        </div>
+
+        <!-- VIDEO -->
+        <div class="ref-row" data-type="video" data-video-id="eMlx5fFNoYc">
+          <span class="ref-type">Video · Explainer</span>
+          <h3 class="ref-title">Attention in Transformers, Visually Explained</h3>
+          <p class="ref-meta">3Blue1Brown · Grant Sanderson, 2024.</p>
+          <div class="video-wrap">
+            <div class="video-cover" style="background-image: url('https://i.ytimg.com/vi/eMlx5fFNoYc/maxresdefault.jpg')">
+              <button type="button" class="video-play" aria-label="Play video">
+                <svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+              <div class="video-caption">
+                <span class="video-source">YouTube · 26 min</span>
+                <div class="video-title-overlay">Attention, visually explained.</div>
+              </div>
+            </div>
+          </div>
+          <p class="video-desc">The single clearest explanation of attention anywhere — Grant Sanderson's visuals make the query/key/value matrices genuinely intuitive. Direct companion to the attention demo on Part 1.</p>
+        </div>
+
+        <div class="ref-row" data-type="video" data-video-id="C_78DM8fG6E">
+          <span class="ref-type">Video · Talk</span>
+          <h3 class="ref-title">The Inside Story of ChatGPT's Astonishing Potential</h3>
+          <p class="ref-meta">Greg Brockman · TED, April 2023.</p>
+          <div class="video-wrap">
+            <div class="video-cover" style="background-image: url('https://i.ytimg.com/vi/C_78DM8fG6E/maxresdefault.jpg')">
+              <button type="button" class="video-play" aria-label="Play video">
+                <svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+              <div class="video-caption">
+                <span class="video-source">TED · 16 min</span>
+                <div class="video-title-overlay">Inside ChatGPT.</div>
+              </div>
+            </div>
+          </div>
+          <p class="video-desc">OpenAI co-founder Greg Brockman demonstrates GPT-4 design principles with live plugin demos, followed by a Chris Anderson interview. Valuable insider perspective — though note Brockman has since departed OpenAI.</p>
+        </div>
+
+        <!-- TOOLS & DOCS - grouped in a compact band -->
+        <div class="refs-tools-band">
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Docs · OpenAI</span>
+            <h3 class="ref-title">OpenAI Platform Documentation</h3>
+            <p class="ref-meta">Official API reference and usage guide.</p>
+            <a class="ref-domain" href="https://platform.openai.com/docs" target="_blank" rel="noopener">platform.openai.com/docs</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Docs · Anthropic</span>
+            <h3 class="ref-title">Anthropic Claude Documentation</h3>
+            <p class="ref-meta">Official Claude API and product docs.</p>
+            <a class="ref-domain" href="https://docs.anthropic.com" target="_blank" rel="noopener">docs.anthropic.com</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Docs · Google</span>
+            <h3 class="ref-title">DeepMind Research Blog</h3>
+            <p class="ref-meta">Research announcements and technical papers from Google DeepMind.</p>
+            <a class="ref-domain" href="https://deepmind.google/research/" target="_blank" rel="noopener">deepmind.google/research</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Course · DeepLearning.AI</span>
+            <h3 class="ref-title">DeepLearning.AI YouTube</h3>
+            <p class="ref-meta">Technical walkthroughs of pre-training, fine-tuning, and deployment.</p>
+            <a class="ref-domain" href="https://www.youtube.com/@Deeplearningai" target="_blank" rel="noopener">youtube.com/@Deeplearningai</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Tool · Model hub</span>
+            <h3 class="ref-title">Hugging Face</h3>
+            <p class="ref-meta">Open repository of pre-trained models, datasets, and interactive demos.</p>
+            <a class="ref-domain" href="https://huggingface.co/models" target="_blank" rel="noopener">huggingface.co/models</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Tool · API</span>
+            <h3 class="ref-title">Google AI Studio</h3>
+            <p class="ref-meta">Browser-based workspace for experimenting with Gemini models.</p>
+            <a class="ref-domain" href="https://aistudio.google.com/" target="_blank" rel="noopener">aistudio.google.com</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Tool · API</span>
+            <h3 class="ref-title">Groq</h3>
+            <p class="ref-meta">Low-latency inference API for open models.</p>
+            <a class="ref-domain" href="https://groq.com/" target="_blank" rel="noopener">groq.com</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Tool · API</span>
+            <h3 class="ref-title">Together AI</h3>
+            <p class="ref-meta">Hosted inference for a wide catalog of open-source models.</p>
+            <a class="ref-domain" href="https://www.together.ai/" target="_blank" rel="noopener">together.ai</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Tool · API</span>
+            <h3 class="ref-title">OpenRouter</h3>
+            <p class="ref-meta">Unified API gateway for multiple LLM providers.</p>
+            <a class="ref-domain" href="https://openrouter.ai/" target="_blank" rel="noopener">openrouter.ai</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Tool · NLP library</span>
+            <h3 class="ref-title">spaCy</h3>
+            <p class="ref-meta">Industrial-strength NLP in Python: tokenisation, POS, NER, parsing.</p>
+            <a class="ref-domain" href="https://spacy.io/" target="_blank" rel="noopener">spacy.io</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Tool · NLP library</span>
+            <h3 class="ref-title">Stanford NLP / Stanza</h3>
+            <p class="ref-meta">Stanford's multilingual toolkit for preprocessing and linguistic analysis.</p>
+            <a class="ref-domain" href="https://stanfordnlp.github.io/stanza/" target="_blank" rel="noopener">stanfordnlp.github.io/stanza</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Tool · Review</span>
+            <h3 class="ref-title">Best free AI APIs for 2025</h3>
+            <p class="ref-meta">MadAppGang review of free LLM API access options.</p>
+            <a class="ref-domain" href="https://madappgang.com/blog/best-free-ai-apis-for-2025-build-with-llms-without/" target="_blank" rel="noopener">madappgang.com</a>
+          </div>
+
+          <div class="ref-row" data-type="tools">
+            <span class="ref-type">Tool · Review</span>
+            <h3 class="ref-title">Best open-source chatbot platforms 2025</h3>
+            <p class="ref-meta">Eesel AI review: Botpress, Rasa, LangChain and alternatives.</p>
+            <a class="ref-domain" href="https://www.eesel.ai/blog/open-source-chatbot-platforms" target="_blank" rel="noopener">eesel.ai</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card reveal">
+      <h2>APA 7th edition reference list</h2>
+      <p>Complete formal citations for all academic, news, and review sources cited in this site.</p>
+      <ul class="resource-list">
+        <li>Aurotek Corp. (n.d.). <em>LLM-powered chatbots vs. traditional chatbots</em>. <a href="https://aurotekcorp.com/llm-powered-chatbots/">aurotekcorp.com</a></li>
+        <li>Bender, E. M., Gebru, T., McMillan-Major, A., &amp; Shmitchell, S. (2021). <em>On the dangers of stochastic parrots: Can language models be too big?</em> Proceedings of FAccT 2021.</li>
+        <li>Cheema, G. S., Azimi, M., Ewerth, R., &amp; Müller-Budack, E. (2025). <em>Leveraging large language models for news values analysis (extended abstract)</em>. CEUR Workshop Proceedings. <a href="https://ceur-ws.org/Vol-4070/short3.pdf">ceur-ws.org/Vol-4070</a></li>
+        <li>Cheema, J. (2025, December 19). <em>The growing importance of large language models in digital marketing</em>. Zelst. <a href="https://www.zelst.io/blog/the-growing-importance-of-large-language-models-in-digital-marketing/">zelst.io</a></li>
+        <li>Cigliano, A., Fallucchi, F., &amp; Gerardi, M. (2024). <em>The impact of digital analysis and large language models in digital humanity</em>. CEUR Workshop Proceedings. <a href="https://ceur-ws.org/Vol-3869/p01.pdf">ceur-ws.org/Vol-3869</a></li>
+        <li>Ji, Z., Lee, N., Frieske, R., Yu, T., Su, D., Xu, Y., ... &amp; Fung, P. (2023). <em>Survey of hallucination in natural language generation</em>. ACM Computing Surveys.</li>
+        <li>MadAppGang. (2025). <em>Best free AI APIs for 2025: Build with LLMs without spending a penny</em>. <a href="https://madappgang.com/blog/best-free-ai-apis-for-2025-build-with-llms-without/">madappgang.com</a></li>
+        <li>Nicholas, G., &amp; Bhatia, A. (2023, May 23). <em>Lost in translation: Large language models in non-English content analysis</em>. Center for Democracy &amp; Technology. <a href="https://cdt.org/insights/lost-in-translation-large-language-models-in-non-english-content-analysis/">cdt.org</a></li>
+        <li>Pangan, K. (2025, November 25). <em>The 7 best open source chatbot platforms in 2025</em>. Eesel AI. <a href="https://www.eesel.ai/blog/open-source-chatbot-platforms">eesel.ai</a></li>
+        <li>Plaum, A., et al. (2024). <em>Empowering media with generative AI and large language models</em>. AI4Media. <a href="https://www.ai4media.eu/wp-content/uploads/2024/10/Empowering-Media-with-Generative-AI-and-Large-Language-Models.pdf">ai4media.eu</a></li>
+        <li>Reuters Institute for the Study of Journalism. (2026, January 5). <em>How will AI reshape the news in 2026?</em> <a href="https://reutersinstitute.politics.ox.ac.uk/news/how-will-ai-reshape-news-2026-forecasts-17-experts-around-world">reutersinstitute.politics.ox.ac.uk</a></li>
+        <li>Stanford Teaching Commons. (n.d.). <em>Defining AI and chatbots</em>. Stanford University. <a href="https://teachingcommons.stanford.edu/teaching-guides/artificial-intelligence-teaching-guide/defining-ai-and-chatbots">teachingcommons.stanford.edu</a></li>
+        <li>Törnberg, P., Valeeva, D., Uitermark, J., &amp; Bail, C. (2023). <em>Simulating social media using large language models to evaluate alternative news feed algorithms</em>. arXiv. <a href="https://arxiv.org/abs/2310.05984">arxiv.org/abs/2310.05984</a></li>
+        <li>Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., ... &amp; Polosukhin, I. (2017). <em>Attention is all you need</em>. NeurIPS 2017.</li>
+        <li>Weidinger, L., et al. (2021). <em>Ethical and social risks of harm from language models</em>. DeepMind.</li>
+        <li>Zhao, H., &amp; Berman, R. (2026). <em>The impact of LLMs on online news consumption and production</em>. arXiv. <a href="https://arxiv.org/abs/2512.24968">arxiv.org/abs/2512.24968</a></li>
+      </ul>
+    </section>
+
+    <div class="button-row">
+      <a class="button-link secondary" href="index.html">← Back to Introduction</a>
+      <a class="button-link secondary" href="part3.html">← Previous: Part 3</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <span>LLM vs Chatbot · Educational Report</span>
+      <span>References · End</span>
+    </div>
+  </footer>
+</body>
+</html>

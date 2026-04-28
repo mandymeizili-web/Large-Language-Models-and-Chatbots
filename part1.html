@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Part 1 · What are LLMs? | LLM vs Chatbot</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-curtain"></div>
+  <div class="scroll-progress"></div>
+
+  <nav class="chapter-rail" aria-label="Chapter navigation">
+    <a href="index.html" data-label="Introduction"></a>
+    <a href="part1.html" data-label="Part 1 · What are LLMs"></a>
+    <a href="part2.html" data-label="Part 2 · LLMs vs Chatbots"></a>
+    <a href="part3.html" data-label="Part 3 · Risks"></a>
+    <a href="references.html" data-label="References"></a>
+  </nav>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html">LLM <em>vs</em> Chatbot</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Introduction</a>
+        <a href="part1.html">Part 1</a>
+        <a href="part2.html">Part 2</a>
+        <a href="part3.html">Part 3</a>
+        <a href="references.html">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="chapter-hero">
+      <div class="hero-body">
+        <p class="eyebrow reveal">Part 01</p>
+        <h1>
+          <span class="mask-reveal" style="--reveal-delay: 80ms">What are</span>
+          <span class="mask-reveal" style="--reveal-delay: 260ms"><em>Large</em> Language Models?</span>
+        </h1>
+        <p class="lede reveal" style="--reveal-delay: 540ms">From rules to emergence — a short history of how machines learned to speak, and why the current generation feels qualitatively different from the last.</p>
+        <p class="reveal" style="--reveal-delay: 720ms">At their core, LLMs predict the <span class="token">next token</span>. Try it on the right — pick a starting phrase, and watch one word appear, then the next, then the next.</p>
+      </div>
+
+      <aside class="hero-hook" aria-label="Token generator demo">
+        <div class="hook-tokengen">
+          <span class="tokengen-hint">Token Generator · Demo</span>
+          <div class="tokengen-prompts">
+            <button type="button" class="tokengen-prompt" data-prompt="The cat sat on the">The cat sat on the…</button>
+            <button type="button" class="tokengen-prompt" data-prompt="Once upon a time">Once upon a time…</button>
+            <button type="button" class="tokengen-prompt" data-prompt="In 2026, AI will">In 2026, AI will…</button>
+          </div>
+          <div class="tokengen-output" aria-live="polite">The cat sat on the</div>
+          <div class="tokengen-meta">
+            <span>Model · demo</span>
+            <span class="tokengen-count">0 tokens</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section-card accent reveal">
+      <h2>1.1 Definition</h2>
+      <p><span class="token">Large Language Models</span> are language models based on <span class="token">artificial neural networks</span>. The "large" refers to the great number of parameters and the massive scale of training data. LLMs use <span class="token">self-supervised</span> machine learning methods, which let them be trained on vast amounts of unlabeled text. They are designed for <span class="token">natural language processing</span> tasks.</p>
+    </section>
+
+    <section class="section-band" aria-labelledby="evolution-heading">
+      <div class="section-head reveal">
+        <p class="eyebrow">1.2 Four evolutionary stages</p>
+        <h2 id="evolution-heading">From statistics to emergence.</h2>
+        <p>Scroll through the stages on the left. The visual on the right morphs to match where you are.</p>
+      </div>
+
+      <div class="scrolly">
+        <div class="scrolly-steps">
+          <article class="scrolly-step" data-step="0">
+            <span class="step-tag">Stage 01</span>
+            <h3>Statistical NLP</h3>
+            <p>Early language modelling relied on <span class="token">statistical methods</span> like Hidden Markov Models for probabilistic inference. Language was treated as surface-level token co-occurrence: useful for small tasks, brittle at scale.</p>
+          </article>
+          <article class="scrolly-step" data-step="1">
+            <span class="step-tag">Stage 02</span>
+            <h3>Neural Language Models</h3>
+            <p>The introduction of <span class="token">RNNs</span> and <span class="token">LSTMs</span> made it possible to produce vectorised representations of language. Suddenly models could capture local context — though long-range dependencies remained a stubborn problem.</p>
+          </article>
+          <article class="scrolly-step" data-step="2">
+            <span class="step-tag">Stage 03</span>
+            <h3>Pre-trained Language Models</h3>
+            <p>The <span class="token">Transformer</span> architecture supported initial pre-training on large-scale unlabeled data. Models like BERT and GPT-2 made "pre-train, then fine-tune" the dominant paradigm.</p>
+          </article>
+          <article class="scrolly-step" data-step="3">
+            <span class="step-tag">Stage 04</span>
+            <h3>LLM Emergence</h3>
+            <p>When parameters exceeded <span class="token">10B</span>, models exhibited unprecedented "qualitative changes" in logical reasoning and cross-domain tasks. This is the era we currently inhabit — and the one this site is about.</p>
+          </article>
+        </div>
+        <div class="scrolly-sticky">
+          <canvas class="scrolly-canvas" aria-hidden="true"></canvas>
+          <div class="scrolly-progress" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <div class="scrolly-caption" aria-hidden="true">
+            <span class="caption-stage">Stage 1 / 4</span>
+            <span class="caption-name">Statistical NLP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="how-heading">
+      <div class="section-head reveal">
+        <p class="eyebrow">1.3 How LLMs work</p>
+        <h2 id="how-heading">Attention is what changed.</h2>
+        <p>The Transformer's core idea — letting every token look at every other — turned long-range context from a problem into a feature.</p>
+      </div>
+
+      <section class="section-card reveal">
+        <h3>Transformer architecture &amp; attention</h3>
+        <p>The core technology of LLMs is the <span class="token">Transformer</span> architecture. Its most important part is the <span class="token">attention mechanism</span>. Attention imitates how people read: it assigns each token a weight so the model can map the relationship across the entire sequence at once. Think of it as a human highlighter — the model catches the important parts quickly, and long-range dependencies stop being a bottleneck.</p>
+
+        <p class="reveal" style="margin-top:18px">Hover any word below. The model is querying that word: watch how it "attends" to the others.</p>
+
+        <div class="attention-demo reveal">
+          <p class="attn-hint">Hover a word · attention weights shown as arcs</p>
+          <div class="attention-sentence" aria-label="Interactive attention demo"></div>
+          <svg class="attention-svg" aria-hidden="true"></svg>
+        </div>
+      </section>
+
+      <section class="section-card reveal">
+        <h3>Three training steps</h3>
+        <p>Modern LLMs learn in three stages: first the model absorbs the shape of language, then it learns how to follow instructions, and finally it's nudged toward human preferences.</p>
+
+        <div class="training-steps">
+          <article class="training-step">
+            <span class="step-num">01</span>
+            <h4>Pre-training</h4>
+            <p><span class="token">Self-supervised</span> learning on massive datasets. The model learns language rules and general knowledge from huge amounts of text.</p>
+          </article>
+          <article class="training-step">
+            <span class="step-num">02</span>
+            <h4>Instruction tuning</h4>
+            <p>The model's task-specific performance is improved through <span class="token">human-written guidance</span>. It starts to behave like an assistant, not just a parrot.</p>
+          </article>
+          <article class="training-step">
+            <span class="step-num">03</span>
+            <h4>Preference alignment</h4>
+            <p>Methods like <span class="token">RLHF</span> and <span class="token">DPO</span> align the model with human values. This is where personality and safety get dialled in.</p>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="section-band" aria-labelledby="paradigm-heading">
+      <div class="section-head reveal">
+        <p class="eyebrow">1.4 LLMs and digital media</p>
+        <h2 id="paradigm-heading">What LLMs change about the media stack.</h2>
+      </div>
+
+      <div class="section-card reveal">
+        <h3>Reshaping content productivity</h3>
+        <p>In the digital media field, an efficiency revolution is already here. In the past, influencers and news teams spent a lot of time on a single short video script or press release. Now, with LLM help, they can deliver multiple high-quality drafts in a fraction of the time. LLMs also take an important role in <span class="token">multimodal generation</span>: they translate human intent into precise creative instructions. You can see this in AI-generated images (e.g. <span class="token">Midjourney</span>) and videos (e.g. <span class="token">Sora</span>).</p>
+      </div>
+
+      <div class="section-card reveal">
+        <h3>The transformation of communication</h3>
+        <p>At the communication level, LLMs have pushed media from one-way talking to genuine creator-user interaction. Traditional news consumption is slowly being replaced by <span class="token">interactive news</span>. For example, users can dialogue with news events in real time through LLM-embedded terminals, digging into the background and logic behind each story. LLMs also support <span class="token">personalized recommendations</span> that go beyond simple algorithmic filtering — by understanding deep user intent, the system can generate customized content briefings.</p>
+      </div>
+    </section>
+
+    <section class="section-card accent reveal">
+      <h2>1.5 Conclusion</h2>
+      <p>LLMs are remodeling how we work and communicate. They are no longer just producers of content — they are more like the organisers and commanders of AI systems. In the future, LLMs will undoubtedly accelerate further high-intelligence development and digitalisation across the media sector.</p>
+    </section>
+
+    <div class="button-row">
+      <a class="button-link secondary" href="index.html">← Introduction</a>
+      <a class="button-link" href="part2.html">Next: Part 2 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <span>LLM vs Chatbot · Educational Report</span>
+      <span>Part 01 of 03</span>
+    </div>
+  </footer>
+</body>
+</html>

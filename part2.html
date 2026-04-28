@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Part 2 · LLMs vs Chatbots | LLM vs Chatbot</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-curtain"></div>
+  <div class="scroll-progress"></div>
+
+  <nav class="chapter-rail" aria-label="Chapter navigation">
+    <a href="index.html" data-label="Introduction"></a>
+    <a href="part1.html" data-label="Part 1 · What are LLMs"></a>
+    <a href="part2.html" data-label="Part 2 · LLMs vs Chatbots"></a>
+    <a href="part3.html" data-label="Part 3 · Risks"></a>
+    <a href="references.html" data-label="References"></a>
+  </nav>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html">LLM <em>vs</em> Chatbot</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="index.html">Introduction</a>
+        <a href="part1.html">Part 1</a>
+        <a href="part2.html">Part 2</a>
+        <a href="part3.html">Part 3</a>
+        <a href="references.html">References</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell">
+    <section class="chapter-hero">
+      <div class="hero-body">
+        <p class="eyebrow reveal">Part 02</p>
+        <h1>
+          <span class="mask-reveal" style="--reveal-delay: 80ms">LLMs <em>vs</em> Chatbots:</span>
+          <span class="mask-reveal" style="--reveal-delay: 260ms">the difference that</span>
+          <span class="mask-reveal" style="--reveal-delay: 440ms">explains everything else.</span>
+        </h1>
+        <p class="lede reveal" style="--reveal-delay: 720ms">An <span class="token">LLM</span> provides language ability. A <span class="token">chatbot</span> turns that ability into a system people actually use — by wrapping it in memory, search, tools, rules, and UI.</p>
+        <p class="reveal" style="--reveal-delay: 900ms">Watch the chatbot on the right come apart. The dark core is the model. Everything else is added around it.</p>
+      </div>
+
+      <aside class="hero-hook" aria-label="LLM and chatbot assembly">
+        <div class="hook-assembly">
+          <button type="button" class="asm-toggle">Disassemble</button>
+          <div class="assembly-stage">
+            <div class="asm-core">LLM</div>
+            <div class="asm-module" data-m="memory">Memory</div>
+            <div class="asm-module" data-m="search">Search</div>
+            <div class="asm-module" data-m="tools">Tools</div>
+            <div class="asm-module" data-m="rules">Rules</div>
+            <div class="asm-module" data-m="ui">UI</div>
+          </div>
+          <div class="asm-label">
+            <span>Current state</span>
+            <strong>Chatbot</strong>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section-band" aria-labelledby="technical-heading">
+      <div class="section-head reveal">
+        <p class="eyebrow">2.0 Technical distinction</p>
+        <h2 id="technical-heading">Two layers of the same stack.</h2>
+        <p>Before we get to the relationship, let's pin down the vocabulary. What exactly is the difference between an LLM and a chatbot, on the level of code and architecture?</p>
+      </div>
+
+      <section class="section-card reveal">
+        <h3>Definitions and relationships</h3>
+        <p>An <span class="token">LLM</span> is the underlying model that generates or analyses language. A <span class="token">chatbot</span> is an application that uses an LLM to simulate conversation with users. In practice, many chatbots are powered by sophisticated LLMs, although some traditional chatbots are still rule-based and rely on scripted flows instead of large-scale generative models.</p>
+        <p>This means that not every chatbot is an LLM, and not every LLM is a chatbot. The model can exist without a conversational interface, and the interface can exist without a generative model if it uses fixed logic. That's why the comparison matters in both academic writing and product design.</p>
+
+        <div class="table-wrap" style="margin-top: 20px">
+          <table>
+            <thead>
+              <tr>
+                <th>Dimension</th>
+                <th>Large language model</th>
+                <th>Chatbot</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Core function</td>
+                <td>Generates or analyses natural language across many tasks</td>
+                <td>Provides a user-facing conversational interface</td>
+              </tr>
+              <tr>
+                <td>Technical role</td>
+                <td>Foundational model layer</td>
+                <td>Application layer</td>
+              </tr>
+              <tr>
+                <td>Typical capability</td>
+                <td>Summarisation, writing, tagging, reasoning, extraction</td>
+                <td>Customer support, Q&amp;A, tutoring, assistance</td>
+              </tr>
+              <tr>
+                <td>Flexibility</td>
+                <td>Broad task generalisation</td>
+                <td>Depends on whether it is rule-based or LLM-based</td>
+              </tr>
+              <tr>
+                <td>Main constraint</td>
+                <td>Cost, bias, hallucination, governance</td>
+                <td>UX design, guardrails, reliability, channel integration</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="section-card reveal">
+        <h3>Use cases in digital media</h3>
+        <p>The two layers serve different roles even when they appear in the same product. Here's how that plays out across four typical media use cases:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Use case</th>
+                <th>LLM role</th>
+                <th>Chatbot role</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>News automation</td>
+                <td>Generates drafts, headlines, summaries at scale</td>
+                <td>Handles reader Q&amp;A and newsroom-facing prompts</td>
+              </tr>
+              <tr>
+                <td>Marketing</td>
+                <td>Produces variant copy, tags, SEO metadata</td>
+                <td>Runs customer-facing campaigns and lead capture</td>
+              </tr>
+              <tr>
+                <td>Social media research</td>
+                <td>Classifies, clusters, summarises large corpora</td>
+                <td>Conducts participant-facing surveys or interviews</td>
+              </tr>
+              <tr>
+                <td>Verification &amp; moderation</td>
+                <td>Flags likely fabrications and inconsistencies</td>
+                <td>Surfaces escalations to human moderators</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <section class="section-band" aria-labelledby="rel-heading">
+      <div class="section-head reveal">
+        <p class="eyebrow">2.1 Relationship overview</p>
+        <h2 id="rel-heading">How to understand it.</h2>
+        <p>The clearest mental model: a chatbot is a designed system built around a language model. Users never touch the model directly.</p>
+      </div>
+
+      <section class="section-card reveal">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>LLM</th>
+                <th>Chatbot System</th>
+                <th>User Experience</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>the language ability behind the system</td>
+                <td>Interface: chat window, prompts, files<br>Rules: how the chatbot is guided to respond<br>Memory: what the chatbot keeps across chats<br>Search / Knowledge: what outside info it can access<br>Tools: what it can do beyond generating text</td>
+                <td>the final form people actually use</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="subsection">
+          <h3>Think of it this way</h3>
+          <p>It is like one person speaking differently at work, with friends, or with a child. The language ability is the same; the role and context shape how it is used.</p>
+
+          <div class="scene-card reveal">
+            <div class="scene-figure" aria-hidden="true">
+              <svg viewBox="0 0 120 140" fill="none">
+                <circle cx="60" cy="42" r="22" fill="#faf7ef" stroke="#0e5457" stroke-width="2"/>
+                <path d="M20 130 Q20 80 60 80 Q100 80 100 130" fill="#faf7ef" stroke="#0e5457" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="52" cy="40" r="2" fill="#17181a"/>
+                <circle cx="68" cy="40" r="2" fill="#17181a"/>
+                <path d="M53 50 Q60 54 67 50" stroke="#17181a" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+
+            <div class="scene-bubbles">
+              <div class="scene-tabs" role="tablist">
+                <button class="scene-tab active" type="button" data-scene="work" role="tab">At work</button>
+                <button class="scene-tab" type="button" data-scene="friends" role="tab">With friends</button>
+                <button class="scene-tab" type="button" data-scene="child" role="tab">With a child</button>
+              </div>
+              <div class="scene-bubble-wrap">
+                <div class="scene-bubble active" data-scene="work" role="tabpanel">"Could we align on the deliverable scope before Friday's review? I want to flag two dependencies."</div>
+                <div class="scene-bubble" data-scene="friends" role="tabpanel">"Yo — we still on for Saturday? Bring the thing. You know the thing."</div>
+                <div class="scene-bubble" data-scene="child" role="tabpanel">"Oh look — that dog is wagging its tail! Do you think it wants a friend?"</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subsection">
+          <h3>Why this matters</h3>
+          <p>Users do not interact with a raw model. They interact with a designed system built around the model. In current products, that system often includes <span class="token">project context</span>, <span class="token">uploaded files</span>, instructions, connected apps, <span class="token">web search</span>, or reusable outputs — rather than "just a model in a chat box."</p>
+        </div>
+      </section>
+    </section>
+
+    <section class="section-band" aria-labelledby="assembly-heading">
+      <div class="section-head reveal">
+        <p class="eyebrow">2.2 Why similar LLMs become different chatbots</p>
+        <h2 id="assembly-heading">Five modules, many recipes.</h2>
+        <p>Click a chatbot on the right — watch the five modules light up to match its recipe.</p>
+      </div>
+
+      <div class="section-card reveal">
+        <p>Similar LLMs can become different chatbots because they are shaped around different product goals.</p>
+
+        <div class="assembly">
+          <div class="assembly-left">
+            <p class="eyebrow" style="margin:0">The five modules</p>
+            <div class="assembly-modules">
+              <div class="assembly-module" data-module="Memory" data-active="false">Memory</div>
+              <div class="assembly-module" data-module="Search" data-active="false">Search</div>
+              <div class="assembly-module" data-module="Role" data-active="false">Role</div>
+              <div class="assembly-module" data-module="Tools" data-active="false">Tools</div>
+              <div class="assembly-module" data-module="Goal" data-active="false">Goal</div>
+            </div>
+
+            <div class="term-list" style="margin-top:14px">
+              <div class="term">
+                <h3>Memory</h3>
+                <p>Some chatbots remember more. They keep past chats, project context, or user preferences — <span class="token">ChatGPT Projects</span>, <span class="token">Gemini personalization</span>, <span class="token">Claude project memory</span>.</p>
+              </div>
+              <div class="term">
+                <h3>Search / Knowledge</h3>
+                <p>Some chatbots look up the outside world: web results, connected documents, or uploaded knowledge. <span class="token">ChatGPT Search</span>, <span class="token">Custom GPTs</span> with files, <span class="token">Gemini connected apps</span>.</p>
+              </div>
+              <div class="term">
+                <h3>Role / Instructions</h3>
+                <p>Some chatbots are shaped into a clearer role — a tutor, a writing partner, a researcher. <span class="token">OpenAI's GPT builder</span>, <span class="token">Gemini Gems</span>, <span class="token">Claude project instructions</span>.</p>
+              </div>
+              <div class="term">
+                <h3>Tools</h3>
+                <p>Some chatbots can do more because they use more tools: browse, analyse files, connect to apps, turn outputs into reusable objects. <span class="token">Canvas</span>, <span class="token">GitHub import</span>, <span class="token">Artifacts</span>.</p>
+              </div>
+              <div class="term">
+                <h3>Product Goal</h3>
+                <p>Some are optimised for different kinds of value — conversation, search, writing, reasoning. <span class="token">DeepSeek-R1</span> frames reasoning itself as something improved via reinforcement learning.</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="assembly-info">
+            <p class="eyebrow" style="margin:0 0 10px">Pick a chatbot</p>
+            <div class="assembly-picker">
+              <button class="assembly-pick active" type="button" data-bot="ChatGPT">ChatGPT</button>
+              <button class="assembly-pick" type="button" data-bot="Gemini">Gemini</button>
+              <button class="assembly-pick" type="button" data-bot="Claude">Claude</button>
+              <button class="assembly-pick" type="button" data-bot="DeepSeek">DeepSeek</button>
+            </div>
+            <h3 class="info-name">ChatGPT</h3>
+            <p class="info-desc">A general-purpose workspace. Strong project and memory features, connected apps, and custom GPTs for workflow support.</p>
+            <div class="assembly-recipe" aria-label="Emphasised modules"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band" aria-labelledby="radar-heading">
+      <div class="section-head reveal">
+        <p class="eyebrow">2.3 What do popular chatbots optimize for?</p>
+        <h2 id="radar-heading">The shape tells the story.</h2>
+        <p>Select a product — the polygon morphs to show where it invests.</p>
+      </div>
+
+      <div class="section-card reveal">
+        <p>Popular chatbots may look similar, but they are built around different priorities.</p>
+
+        <div class="radar-wrap">
+          <svg class="radar-svg" aria-label="Radar comparison chart"></svg>
+          <div class="radar-picker" role="tablist">
+            <button class="radar-pick active" type="button" data-bot="ChatGPT" role="tab">
+              <span>ChatGPT</span><span class="tag">General workspace</span>
+            </button>
+            <button class="radar-pick" type="button" data-bot="Gemini" role="tab">
+              <span>Gemini</span><span class="tag">Ecosystem assistant</span>
+            </button>
+            <button class="radar-pick" type="button" data-bot="Claude" role="tab">
+              <span>Claude</span><span class="tag">Thinking &amp; making</span>
+            </button>
+            <button class="radar-pick" type="button" data-bot="DeepSeek" role="tab">
+              <span>DeepSeek</span><span class="tag">Reasoning-first</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="subsection">
+          <h3>Why this happens</h3>
+          <p>These differences don't always come from training a completely different model from scratch. Often, they come from a combination of <span class="token">post-training</span>, <span class="token">memory design</span>, <span class="token">connected knowledge</span>, instructions, tools, and product strategy. In other words, chatbot competition is not only about model quality — it's also about what kind of interface each product wants AI to become.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-band chatbot-band" aria-labelledby="chatbot-heading">
+      <div class="section-head reveal" style="max-width: 820px; margin: 0 auto 28px; text-align: left">
+        <p class="eyebrow">End of Part 2 · Try it yourself</p>
+        <h2 id="chatbot-heading">Feel the simplest possible version.</h2>
+        <p>You've seen the five modules, the recipes, and the radar. Here's a chatbot that uses almost none of them — a fixed prompt list and scripted answers. Feel the difference.</p>
+      </div>
+
+      <aside class="chatbot-widget reveal" aria-labelledby="chatbot-heading">
+        <div class="chat-header">
+          <p class="eyebrow" style="margin:0 0 6px">Demo chatbot</p>
+          <h2 style="font-size: 1.25rem; margin: 0 0 4px">A bare-bones version.</h2>
+          <p>Responses are pre-written. The point is to feel the interface layer — not the model.</p>
+        </div>
+        <div class="chat-messages" data-chat-messages aria-live="polite">
+          <div class="message bot">Ask a question from the report.</div>
+        </div>
+        <div class="prompt-list" aria-label="Suggested prompts">
+          <button class="prompt-button" type="button" data-prompt="What is an LLM?">What is an LLM?</button>
+          <button class="prompt-button" type="button" data-prompt="What is the relationship between LLMs and chatbots?">What is the relationship between LLMs and chatbots?</button>
+          <button class="prompt-button" type="button" data-prompt="What are the main risks?">What are the main risks?</button>
+          <button class="prompt-button" type="button" data-prompt="How are chatbots different from LLMs?">How are chatbots different from LLMs?</button>
+          <button class="prompt-button" type="button" data-prompt="Why does this topic matter in digital media?">Why does this topic matter in digital media?</button>
+          <button class="prompt-button" type="button" data-prompt="How do LLMs work?">How do LLMs work?</button>
+          <button class="prompt-button" type="button" data-prompt="What makes similar LLMs become different chatbots?">What makes similar LLMs become different chatbots?</button>
+        </div>
+        <form class="chat-form" data-chat-form>
+          <input data-chat-input type="text" aria-label="Chatbot question" placeholder="Ask from the report">
+          <button type="submit">Send</button>
+        </form>
+      </aside>
+    </section>
+
+    <div class="button-row">
+      <a class="button-link secondary" href="part1.html">← Previous: Part 1</a>
+      <a class="button-link" href="part3.html">Next: Part 3 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-shell">
+      <span>LLM vs Chatbot · Educational Report</span>
+      <span>Part 02 of 03</span>
+    </div>
+  </footer>
+</body>
+</html>
